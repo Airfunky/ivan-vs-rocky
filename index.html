@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function sprawdz(){
+            let liczba = document.getElementById('pole').value.trim()
+            let Wartosc = document.getElementById('Wartosc')
+        
+
+             if (liczba === "") {
+                 Wartosc.innerHTML = "Pole nie może być puste!"
+                return};
+            
+             
+             if (isNaN(Number(liczba))) {
+                 Wartosc.innerHTML = "To nie jest poprawna liczba!"};
+
+
+            if(liczba<30) Wartosc.innerHTML = 'Za słaby cios – Rocky nawet tego nie poczuł'
+            else if(liczba>=30 && liczba<=69) Wartosc.innerHTML = 'Walka wyrównana – Drago nadal groźny.'
+            else if(liczba>=70 && liczba<=99 ) Wartosc.innerHTML = 'Mocny cios – Drago ma przewagę'
+            else if(liczba>100) Wartosc.innerHTML = 'IF HE DIES, HE DIES – Drago wygrywa walkę'
+        }
+    </script>
+</head>
+<body>
+    <label for="pole">Siła Ciosu</label>
+    <input type='text' id="pole">
+    <input type="submit" value="sprawdz" onclick="sprawdz()">
+
+    <div id="Wartosc"></div>
+</body>
+</html>
